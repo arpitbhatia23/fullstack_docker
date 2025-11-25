@@ -9,7 +9,7 @@ app.use(
       "http://localhost:5173",
       "http://localhost:5174",
       "http://localhost:3000",
-      "https://frontend-j457.onrender.com/",
+      "https://frontend-j457.onrender.com",
     ],
     credentials: true,
   })
