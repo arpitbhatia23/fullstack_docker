@@ -7,7 +7,7 @@ function App() {
   const [data, setdata] = useState("");
 
   const getdata = async () => {
-    const res = await fetch("http://localhost:8000/api/message");
+    const res = await fetch("https://backend-ovoj.onrender.com/api/message");
     const data = await res.json();
     setdata(data.message);
   };
